@@ -1,0 +1,10 @@
+<UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="./DropboxTestMain.uss" />
+    <ui:VisualElement name="screen" class="screen">
+        <ui:VisualElement name="card" class="card">
+            <ui:Label name="title-label" text="Dropbox Test" class="title-label" />
+            <ui:Label name="file-content-label" text="No Dropbox file loaded yet." class="file-content-label" />
+            <ui:Label name="debug-label" text="Idle" class="debug-label" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</UXML>

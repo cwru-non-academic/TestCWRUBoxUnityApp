@@ -1,0 +1,58 @@
+.screen {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    background-color: rgb(18, 26, 38);
+}
+
+.card {
+    width: 100%;
+    max-width: 760px;
+    min-height: 320px;
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    justify-content: space-between;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: rgb(56, 82, 117);
+    border-right-color: rgb(56, 82, 117);
+    border-bottom-color: rgb(56, 82, 117);
+    border-left-color: rgb(56, 82, 117);
+    background-color: rgba(28, 39, 56, 0.96);
+}
+
+.title-label {
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: rgb(159, 186, 220);
+    -unity-font-style: bold;
+}
+
+.file-content-label {
+    flex-grow: 1;
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: rgb(237, 245, 255);
+    white-space: normal;
+    -unity-text-align: upper-left;
+    -unity-font-style: bold;
+}
+
+.debug-label {
+    font-size: 16px;
+    color: rgb(158, 184, 219);
+    white-space: normal;
+    -unity-text-align: upper-left;
+}
